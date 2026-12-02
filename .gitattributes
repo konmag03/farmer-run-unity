@@ -1,0 +1,5 @@
+Assets/TextMesh[[:space:]]Pro/** linguist-vendored
+Assets/Settings/** linguist-vendored
+*.unity linguist-generated
+*.asset linguist-generated
+*.mat linguist-generated
