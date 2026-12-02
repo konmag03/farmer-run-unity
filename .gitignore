@@ -1,0 +1,52 @@
+# --- Unity generated folders ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+
+# --- IDE / generated project files ---
+.vs/
+.vscode/
+.idea/
+.gradle/
+ExportedObj/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+
+# --- Builds ---
+*.apk
+*.aab
+*.unitypackage
+
+# --- Third-party course assets (Unity Learn "Create with Code" / Synty Studios).
+#     Not licensed for redistribution, so they are NOT included in this repository. ---
+Assets/Course Library/
+Assets/Course Library.meta
+Assets/TutorialInfo/
+Assets/TutorialInfo.meta
+Assets/Readme.asset
+Assets/Readme.asset.meta
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+Report.pdf
